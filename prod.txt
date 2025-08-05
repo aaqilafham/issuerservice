@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "terraform_version": "1.11.3",
+  "serial": 1,
+  "lineage": "9f134fda-b2ff-3dad-681f-520701e3e136",
+  "outputs": {},
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "aws_security_group",
+      "name": "prod_lb",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:ec2:eu-west-2:842676011902:security-group/sg-0fe242f9808a47085",
+            "description": "Managed by Terraform",
+            "egress": [],
+            "id": "sg-0fe242f9808a47085",
+            "ingress": [],
+            "name": "backend_prod_lb",
+            "name_prefix": "",
+            "owner_id": "842676011902",
+            "region": "eu-west-2",
+            "revoke_rules_on_delete": false,
+            "tags": null,
+            "tags_all": {},
+            "timeouts": null,
+            "vpc_id": "vpc-069d7b64492ed399c"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6OTAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIxIn0="
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
+
